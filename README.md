@@ -1,16 +1,44 @@
-## Hi there 👋
 
-<!--
-**maramnidal521-tech/maramnidal521-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=blueviolet)
 
-Here are some ideas to get you started:
+# Hi, I'm Maram Nidal 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Full Stack Web Developer
+
+I am a Computer Engineering graduate with a passion for web development and building modern, responsive, and functional web applications. I enjoy working on both frontend and backend development and continuously improving my technical skills.
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+[![Languages](https://skillicons.dev/icons?i=js,ts,java,cpp,sql)](https://skillicons.dev)
+
+### Frontend Development
+[![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs)](https://skillicons.dev)
+
+### Backend Development
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs)](https://skillicons.dev)
+
+### Databases
+[![Databases](https://skillicons.dev/icons?i=mongodb,postgresql)](https://skillicons.dev)
+
+### Tools
+[![Tools](https://skillicons.dev/icons?i=git,github,postman,vscode,figma)](https://skillicons.dev)
+
+---
+
+## 💼 Experience & Training
+
+- **Software Developer** – Gear Matter AI
+- **UI/UX Intern** – Barq Digital Agency
+- **Flutter Development Trainee** – DOT Jordan
+
+---
+
+## 🚀 Featured Projects
+
+<!-- Projects will be added soon -->
+
+---
+
