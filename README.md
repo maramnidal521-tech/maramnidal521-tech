@@ -1,5 +1,5 @@
 
-![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=blueviolet)
+![](https://komarev.com/ghpvc/?username=maramnidal521-tech&label=Profile+Views&color=blueviolet)
 
 # Hi, I'm Maram Nidal 👋
 
@@ -32,7 +32,7 @@ I am a Computer Engineering graduate with a passion for web development and buil
 
 - **Software Developer** – Gear Matter AI
 - **UI/UX Intern** – Barq Digital Agency
-- **Flutter Development Trainee** – DOT Jordan
+- **Full stack Development Trainee** – DOT Jordan
 
 ---
 
